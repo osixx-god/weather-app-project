@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@font-face {
+    font-family: "Bricolage_Grotesque";
+    src: url("/public/assets/fonts/Bricolage_Grotesque/BricolageGrotesque-VariableFont_opsz\,wdth\,wght.ttf");
+}
+
+@theme {
+    --font-display: "Bricolage_Grotesque", sans-serif;
+
+    --color-brand-neutral-900: hsl(243, 96%, 9%);
+--color-brand-neutral-800: hsl(243, 27%, 20%);
+--color-brand-neutral-700: hsl(243, 23%, 24%);
+--color-brand-neutral-600: hsl(243, 23%, 30%);
+--color-brand-neutral-300: hsl(240, 6%, 70%);
+--color-brand-neutral-200: hsl(250, 6%, 84%);
+--color-brand-neutral-0: hsl(0, 0%, 100%);
+
+--color-brand-orange: hsl(28, 100%, 52%);
+
+--color-brand-blue-500: hsl(233, 67%, 56%);
+--color-brand-blue-700: hsl(248, 70%, 36%);
+
+}
